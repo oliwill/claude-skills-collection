@@ -12,7 +12,7 @@ RED='\033[0;31m'
 NC='\033[0m' # No Color
 
 # 配置
-REPO_URL="https://github.com/your-username/claude-skills-collection.git"
+REPO_URL="https://github.com/oliwill/claude-skills-collection.git"
 CLAUDE_SKILLS_DIR="${HOME}/.claude/skills"
 TEMP_DIR=$(mktemp -d)
 
